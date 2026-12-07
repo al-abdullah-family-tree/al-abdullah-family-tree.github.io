@@ -21,8 +21,9 @@
    PICTURE: جذع أخضر نازل من الجد والجدة، وتتفرع منه أغصان الأبناء بالترتيب
    COLOUR and TYPE: أرضية رملية، أخضر نخلي غامق، ذهبي للتمييز؛ Aref Ruqaa للعنوان وPlex Arabic للنص
    LAYOUT: عمود واحد، الجذر فوق، الأغصان تحت تنفتح وتتسكر، بحث وأرقام فوق */
-:root{color-scheme:light dark;--bg:light-dark(#f4eddd,#111a15);--card:light-dark(#fffaf0,#19251f);--ink:light-dark(#1c2a22,#ece4d1);--mut:light-dark(#5e6a60,#a8b0a4);--g:light-dark(#1f5240,#79bf9c);--gd:light-dark(#163d30,#0c1410);--au:light-dark(#a8741f,#d9a74e);--ln:light-dark(#d9ccb0,#2c3a32)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#f4eddd;--card:#fffaf0;--ink:#1c2a22;--mut:#5e6a60;--g:#1f5240;--gd:#163d30;--au:#a8741f;--ln:#d9ccb0;--kidbg:#f6efe0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111a15;--card:#19251f;--ink:#ece4d1;--mut:#a8b0a4;--g:#79bf9c;--gd:#0c1410;--au:#d9a74e;--ln:#2c3a32;--kidbg:#15201a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111a15;--card:#19251f;--ink:#ece4d1;--mut:#a8b0a4;--g:#79bf9c;--gd:#0c1410;--au:#d9a74e;--ln:#2c3a32;--kidbg:#15201a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
@@ -62,7 +63,7 @@ summary::-webkit-details-marker{display:none}
 .ct i{font-style:normal;display:block;line-height:1;font-size:16px;color:var(--mut);transition:transform .2s}
 details[open] .ct i{transform:rotate(180deg)}
 .kids{list-style:none;margin:0;padding:4px 14px 14px;border-top:1px dashed var(--ln);display:grid;gap:8px}
-.kid{display:grid;gap:8px;padding:10px 12px;border-radius:10px;background:light-dark(#f6efe0,#15201a)}
+.kid{display:grid;gap:8px;padding:10px 12px;border-radius:10px;background:var(--kidbg)}
 .kh{display:flex;flex-direction:column;line-height:1.35}.nr{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.kc{font-size:13px;color:var(--au);white-space:nowrap}.kh .n{font-weight:600;font-size:17px}
 .gk{display:flex;align-items:flex-start;gap:8px}.gk .gl{padding-top:6px}.cl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;flex:1}.cl.fit{gap:3px}.cl.fit>span{font-size:13px;padding:2px 5px}.kh:not(:last-child){padding-bottom:8px;border-bottom:1px dotted var(--ln)}
 .cl>span{display:inline-block;line-height:1.5;font-size:14px;padding:2px 10px;border-radius:999px;border:1px solid var(--ln);background:var(--card)}
